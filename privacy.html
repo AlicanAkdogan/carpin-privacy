@@ -12,7 +12,7 @@
 </head>
 <body>
 <h1>CarPin – Privacy Policy</h1>
-<p>Last updated: <strong>21.11.2026</strong></p>
+<p>Last updated: <strong>28.11.2026</strong></p>
 <p>CarPin ("the app") shows widgets such as speed, weather and countdowns on your iPhone and on the CarPlay screen. This policy explains what the app uses and why. We do not ask you to create an account and we do not sell your data.</p>
 
 <h2>What the app uses</h2>
@@ -23,6 +23,8 @@
   <li><strong>Car details you enter</strong> (name, plate, notes, service date). Stored only on your device.</li>
   <li><strong>Device identifier.</strong> A random identifier is kept in your device's Keychain so that your subscription can be recognised. It is not linked to your name or contacts.</li>
   <li><strong>Purchases.</strong> Subscriptions are handled by Apple. We use RevenueCat to check whether your subscription is active. RevenueCat receives an anonymous user ID and purchase information. See <a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a>.</li>
+  <li><strong>Usage statistics.</strong> The app counts basic actions with Firebase Analytics (Google), for example which screen is opened, which widget template is added, which speedometer design is chosen, and whether the subscription screen is shown or a subscription is started. This data is used only to understand which features are useful and to improve the app. It does not include your name, location, photos, notes or car details. Advertising features are turned off, and the data is not used for tracking you across other apps or websites. See <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.</li>
+  <li><strong>Install statistics.</strong> When the app starts, it sends our own server a random installation ID created by the app (not your advertising ID), the app version, the device model (for example "iPhone16,2") and the iOS version. We use this only to count installs and active devices and to see which app and iOS versions are in use. It is not linked to your identity. The app also downloads the widget gallery settings from the same server.</li>
   <li><strong>Crash reports.</strong> If the app crashes or hits an error, a crash report is sent to Firebase Crashlytics (Google). It contains technical details such as the device model, iOS version, app version and where in the code the error happened, plus a random installation ID. It does not include your name, location, photos or car details, and it is used only to fix bugs. See <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.</li>
 </ul>
 
@@ -30,9 +32,11 @@
 <ul>
   <li><strong>Apple</strong> (WeatherKit, App Store, CarPlay).</li>
   <li><strong>RevenueCat</strong> (subscription management).</li>
+  <li><strong>Our own server</strong> (install statistics and widget gallery settings), hosted by us.</li>
   <li><strong>Google Firebase Crashlytics</strong> (crash reports).</li>
+  <li><strong>Google Firebase Analytics</strong> (usage statistics).</li>
 </ul>
-<p>We do not use advertising or tracking SDKs, and we do not use analytics.</p>
+<p>We do not use advertising or tracking SDKs. The only analytics we use is Firebase Analytics, with advertising features turned off.</p>
 
 <h2>Your choices</h2>
 <p>You can turn off location, camera or photo access at any time in iOS Settings. Deleting the app removes the data stored on your device. You can cancel a subscription in Settings &gt; Apple ID &gt; Subscriptions.</p>
